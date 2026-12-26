@@ -7,15 +7,25 @@
   </picture>
 </h1>
 
-[![Designed with CAPE](assets/designed-with-cape.svg)](CAPE.md)
+[![Designed with CAPE](assets/designed-with-cape.svg)](CAPE.md) [![Installs on skills.sh](https://skills.sh/b/rcaferati/agentic-awesome-button)](https://skills.sh/rcaferati/agentic-awesome-button)
 
-[**Get AGENTS.md**](AGENTS.md) · [Download the playground](examples/playground.html) · [See example prompts](#try-it-in-your-project)
+[**Install the skill**](#install-the-skill) · [Get AGENTS.md](AGENTS.md) · [Download the playground](examples/playground.html) · [See example prompts](#try-it-in-your-project)
 
-Give your coding agent [AGENTS.md](AGENTS.md) and a brief. It builds an Awesome Button in your project’s language and UI framework, with a press you can feel and a personality that fits your app. There’s no Awesome Button package to install.
+Give your coding agent the guide and a brief. It builds an Awesome Button in your project’s language and UI framework, with a press you can feel and a personality that fits your app. The button lives in your codebase without an Awesome Button dependency.
+
+## Install the skill
+
+Run this from your project and choose your coding agent when prompted.
+
+```sh
+npx skills add rcaferati/agentic-awesome-button
+```
+
+The [awesome-button skill](skills/awesome-button/SKILL.md) contains the same instructions as [AGENTS.md](AGENTS.md). For a one-off task, you can skip installation and attach that file or paste its contents into the conversation. Keep your existing project instructions in place.
 
 ## Try it in your project
 
-Attach [AGENTS.md](AGENTS.md) to the task or paste its contents into the conversation. Keep your existing project instructions in place. A single sentence is enough.
+Ask your agent for an Awesome Button. A single sentence is enough.
 
 > Design an Awesome Button for Flutter.
 
