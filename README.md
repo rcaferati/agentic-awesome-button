@@ -7,7 +7,9 @@
   </picture>
 </h1>
 
-[![Designed with CAPE](assets/designed-with-cape.svg)](CAPE.md) [![Installs on skills.sh](https://skills.sh/b/rcaferati/agentic-awesome-button)](https://skills.sh/rcaferati/agentic-awesome-button)
+[![Designed with CAPE](assets/designed-with-cape.svg)](CAPE.md) [![Installs on skills.sh][skills-installs]](https://skills.sh/rcaferati/agentic-awesome-button)
+
+[skills-installs]: https://img.shields.io/badge/dynamic/xml?url=https://www.skills.sh/rcaferati/agentic-awesome-button&query=%2F%2Fspan%5Bcontains%28.%2C%22total%20install%22%29%5D%2Ftext%28%29%5B1%5D&label=skills.sh%20installs&labelColor=30364d&color=583adb
 
 [**Install the skill**](#install-the-skill) · [Get AGENTS.md](AGENTS.md) · [Download the playground](examples/playground.html) · [See example prompts](#try-it-in-your-project)
 
