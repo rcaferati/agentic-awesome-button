@@ -1,0 +1,34 @@
+{
+  "name": "awesome-button",
+  "version": "1.0.0",
+  "description": "Design, implement, or review tactile 3D buttons in your project's UI framework.",
+  "author": {
+    "name": "Rafael Caferati",
+    "url": "https://github.com/rcaferati"
+  },
+  "homepage": "https://github.com/rcaferati/agentic-awesome-button",
+  "repository": "https://github.com/rcaferati/agentic-awesome-button",
+  "license": "MIT",
+  "keywords": ["button", "interaction-design", "animation", "accessibility", "design-system"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Awesome Button",
+    "shortDescription": "Build tactile 3D buttons",
+    "longDescription": "Design a button that sinks under pressure and springs back on release. Give your coding agent a brief and it can build a new button, adapt an existing control, or review a family of buttons in your project's language and UI framework.\n\nThe skill guides the agent through press feel, animated progress, cancellation, keyboard focus, and reduced motion. It preserves your existing actions and leaves visual choices open to your brief.\n\nThis plugin supplies instructions. Your agent needs access to the project to edit it and a working runtime to verify the result in motion.",
+    "developerName": "Rafael Caferati",
+    "category": "Developer Tools",
+    "capabilities": ["Design buttons", "Implement interactions", "Review accessibility"],
+    "websiteURL": "https://github.com/rcaferati/agentic-awesome-button",
+    "supportURL": "https://github.com/rcaferati/agentic-awesome-button/issues",
+    "privacyPolicyURL": "https://github.com/rcaferati/agentic-awesome-button/blob/main/PRIVACY.md",
+    "defaultPrompt": [
+      "Design an Awesome Button for my app using its existing UI framework.",
+      "Give my Save button a tactile press and animated progress. Keep the current save handler.",
+      "Review this button for keyboard focus, reduced motion, and duplicate actions."
+    ],
+    "brandColor": "#583ADB",
+    "brandColorDark": "#B6A7FF",
+    "composerIcon": "./assets/awesome-button.svg",
+    "logo": "./assets/awesome-button.svg"
+  }
+}

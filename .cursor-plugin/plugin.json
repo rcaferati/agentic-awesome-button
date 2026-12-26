@@ -1,0 +1,15 @@
+{
+  "name": "awesome-button",
+  "displayName": "Awesome Button",
+  "version": "1.0.0",
+  "description": "Design, implement, or review tactile 3D buttons in your project's UI framework.",
+  "author": {
+    "name": "Rafael Caferati"
+  },
+  "homepage": "https://github.com/rcaferati/agentic-awesome-button",
+  "repository": "https://github.com/rcaferati/agentic-awesome-button",
+  "license": "MIT",
+  "keywords": ["button", "interaction-design", "animation", "accessibility", "design-system"],
+  "logo": "assets/awesome-button.svg",
+  "skills": "./skills/"
+}

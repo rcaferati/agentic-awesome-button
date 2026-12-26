@@ -1,0 +1,16 @@
+{
+  "name": "rcaferati-buttons",
+  "owner": {
+    "name": "Rafael Caferati"
+  },
+  "metadata": {
+    "description": "Awesome Button for coding agents. Build tactile, animated controls in your project's UI framework."
+  },
+  "plugins": [
+    {
+      "name": "awesome-button",
+      "source": "./",
+      "description": "Design, implement, or review tactile 3D buttons in your project's UI framework."
+    }
+  ]
+}

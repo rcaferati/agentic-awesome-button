@@ -25,6 +25,27 @@ npx skills add rcaferati/agentic-awesome-button
 
 The [awesome-button skill](skills/awesome-button/SKILL.md) contains the same instructions as [AGENTS.md](AGENTS.md). For a one-off task, you can skip installation and attach that file or paste its contents into the conversation. Keep your existing project instructions in place.
 
+<details>
+<summary>Install as a plugin in Codex or Claude Code</summary>
+
+Choose one installation method. The plugins use the same skill as the command above.
+
+**Codex CLI**
+
+```sh
+codex plugin marketplace add rcaferati/agentic-awesome-button
+codex plugin add awesome-button@rcaferati-buttons
+```
+
+**Claude Code**
+
+```text
+/plugin marketplace add rcaferati/agentic-awesome-button
+/plugin install awesome-button@rcaferati-buttons
+```
+
+</details>
+
 ## Try it in your project
 
 Ask your agent for an Awesome Button. A single sentence is enough.
@@ -138,3 +159,5 @@ Released under the [MIT License](LICENSE).
 You may use these instructions to create Awesome Buttons for personal, commercial and proprietary projects. Independently created implementations do not inherit this repository’s license merely by following the guide.
 
 When you share copies or substantial portions of these instructions or the included examples, preserve the applicable copyright and permission notices.
+
+[Plugin privacy policy](PRIVACY.md) · [Get support](https://github.com/rcaferati/agentic-awesome-button/issues)
