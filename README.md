@@ -3,7 +3,7 @@
     <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/gallery-small-still.png">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/gallery-still.png">
     <source media="(max-width: 600px)" srcset="assets/gallery-small.webp">
-    <img src="assets/gallery.webp" width="840" alt="Agentic Awesome Button. A guide for coding agents. One set of instructions. Countless interpretations. Any platform.">
+    <img src="assets/gallery.webp" width="840" alt="Agentic Awesome Button. An AI agent skill. Creative freedom. Predictable interactions. Any platform.">
   </picture>
 </h1>
 
@@ -13,9 +13,11 @@
 [clawhub-installs]: https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fclawhub.ai%2Fapi%2Fv1%2Fskills%2Fawesome-button&query=%24.skill.stats.installs&label=ClawHub%20installs&labelColor=30364d&color=583adb
 [clawhub]: https://clawhub.ai/rcaferati/skills/awesome-button
 
-[**Install the skill**](#install-the-skill) · [Get AGENTS.md](AGENTS.md) · [Download the playground](examples/playground.html) · [See example prompts](#try-it-in-your-project)
+**An AI agent skill for designing and building expressive, animated 3D buttons across platforms.** You describe the action. Your agent designs the interaction and writes the code in your app’s UI framework. No additional button library required.
 
-Give your coding agent the guide and a brief. It builds an Awesome Button in your project’s language and UI framework, with a press you can feel and a personality that fits your app. The button lives in your codebase without an Awesome Button dependency.
+The skill follows [Creative Agency, Predictable Execution (CAPE)](CAPE.md). Your agent can turn [the same Save action](#one-action-four-interpretations) into a receipt printer or an instant camera. Both designs preserve your save handler and block repeat taps while it runs.
+
+[**Install the skill**](#install-the-skill) · [See example prompts](#try-it-in-your-project) · [Download the playground](https://github.com/rcaferati/agentic-awesome-button/releases/download/v1.0.0/playground.html) · [Get AGENTS.md](AGENTS.md)
 
 ## Install the skill
 
@@ -85,7 +87,7 @@ When your agent can run the project, ask it to try the button at actual size and
   <img src="assets/showcase.webp" width="840" alt="Six web buttons in action. A ticket launches a paper plane, a slingshot flexes, a rocket takes off, letter tiles turn, sound waves pulse and a record spins.">
 </picture>
 
-These recordings show six of the eight designs in the offline playground. On GitHub, open [playground.html](examples/playground.html), choose **Download raw file** and open the saved file in your browser. Try a quick tap, a long hold and a press that you cancel by dragging away.
+These recordings show six of the eight designs in the [offline playground](examples/playground.html). [Download the HTML file](https://github.com/rcaferati/agentic-awesome-button/releases/download/v1.0.0/playground.html) and open it in your browser. Try a quick tap, a long hold and a press that you cancel by dragging away.
 
 ## One action, four interpretations
 
@@ -111,10 +113,10 @@ These four designs came from the early **Creative** and **Remix** experiments. S
   <img src="assets/press.webp" width="840" alt="Slingshot and a plot of its measured face position. Hover lowers it slightly, a held press takes it to full depth and release carries it past the hover position before it settles.">
 </picture>
 
-The line follows the face of **Slingshot** during a real press, replayed at half speed. Watch the little crest just after release. That’s the rebound.
+The graph tracks the face of **Slingshot** during a real press, replayed at half speed. The peak just after release shows the rebound.
 
 - **Pressure.** Hover feels like the beginning of a press. On contact, the face carries its contents down into a darker base. The shadow disappears at full depth. The target stays put.
-- **Release.** Let go and the face springs back. Drag away before releasing and you get the spring without the action.
+- **Release.** The face rebounds before settling into place. Dragging away before release preserves the motion and cancels the action.
 - **Progress.** When a release starts work, the same surface carries you through the wait, the confirmed result and recovery. A missing reply leaves the outcome open and repeat taps blocked.
 
 ## Choose the tone
