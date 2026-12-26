@@ -7,9 +7,11 @@
   </picture>
 </h1>
 
-[![Designed with CAPE](assets/designed-with-cape.svg)](CAPE.md) [![Installs on skills.sh][skills-installs]](https://skills.sh/rcaferati/agentic-awesome-button)
+[![Designed with CAPE](assets/designed-with-cape.svg)](CAPE.md) [![Installs on skills.sh][skills-installs]](https://skills.sh/rcaferati/agentic-awesome-button) [![Installs on ClawHub][clawhub-installs]][clawhub]
 
 [skills-installs]: https://img.shields.io/badge/dynamic/xml?url=https://www.skills.sh/rcaferati/agentic-awesome-button&query=%2F%2Fspan%5Bcontains%28.%2C%22total%20install%22%29%5D%2Ftext%28%29%5B1%5D&label=skills.sh%20installs&labelColor=30364d&color=583adb
+[clawhub-installs]: https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fclawhub.ai%2Fapi%2Fv1%2Fskills%2Fawesome-button&query=%24.skill.stats.installs&label=ClawHub%20installs&labelColor=30364d&color=583adb
+[clawhub]: https://clawhub.ai/rcaferati/skills/awesome-button
 
 [**Install the skill**](#install-the-skill) · [Get AGENTS.md](AGENTS.md) · [Download the playground](examples/playground.html) · [See example prompts](#try-it-in-your-project)
 
@@ -26,9 +28,9 @@ npx skills add rcaferati/agentic-awesome-button
 The [awesome-button skill](skills/awesome-button/SKILL.md) contains the same instructions as [AGENTS.md](AGENTS.md). For a one-off task, you can skip installation and attach that file or paste its contents into the conversation. Keep your existing project instructions in place.
 
 <details>
-<summary>Install as a plugin in Codex or Claude Code</summary>
+<summary>Install with Codex, Claude Code or OpenClaw</summary>
 
-Choose one installation method. The plugins use the same skill as the command above.
+Choose one installation method. Each uses the same instructions as the command above.
 
 **Codex CLI**
 
@@ -42,6 +44,12 @@ codex plugin add awesome-button@rcaferati-buttons
 ```text
 /plugin marketplace add rcaferati/agentic-awesome-button
 /plugin install awesome-button@rcaferati-buttons
+```
+
+**OpenClaw via [ClawHub][clawhub]**
+
+```sh
+openclaw skills install @rcaferati/awesome-button
 ```
 
 </details>
@@ -154,10 +162,10 @@ The agent can invent how the plane takes off. If you drag off the button before 
 
 ## License
 
-Released under the [MIT License](LICENSE).
+This repository is released under the [MIT License](LICENSE). The skill distributed through [ClawHub][clawhub] is licensed under [MIT-0](https://spdx.org/licenses/MIT-0.html).
 
 You may use these instructions to create Awesome Buttons for personal, commercial and proprietary projects. Independently created implementations do not inherit this repository’s license merely by following the guide.
 
-When you share copies or substantial portions of these instructions or the included examples, preserve the applicable copyright and permission notices.
+When you share copies or substantial portions of the instructions or examples from this repository, preserve the applicable copyright and permission notices.
 
 [Plugin privacy policy](PRIVACY.md) · [Get support](https://github.com/rcaferati/agentic-awesome-button/issues)
