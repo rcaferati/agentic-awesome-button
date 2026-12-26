@@ -1,7 +1,7 @@
 {
   "name": "awesome-button",
-  "version": "1.0.0",
-  "description": "Design, implement, or review tactile 3D buttons in your project's UI framework.",
+  "version": "1.0.1",
+  "description": "An AI agent skill for designing and building expressive, animated 3D buttons across platforms. Built on CAPE, it gives agents creative freedom over design and motion while preserving predictable interactions.",
   "author": {
     "name": "Rafael Caferati",
     "url": "https://github.com/rcaferati"
@@ -9,12 +9,12 @@
   "homepage": "https://github.com/rcaferati/agentic-awesome-button",
   "repository": "https://github.com/rcaferati/agentic-awesome-button",
   "license": "MIT",
-  "keywords": ["button", "interaction-design", "animation", "accessibility", "design-system"],
+  "keywords": ["awesome-button", "ai-agent-skill", "3d-button", "ui-design", "interaction-design", "microinteractions", "animation", "accessibility", "design-system", "cape"],
   "skills": "./skills/",
   "interface": {
     "displayName": "Awesome Button",
-    "shortDescription": "Build tactile 3D buttons",
-    "longDescription": "Design a button that sinks under pressure and springs back on release. Give your coding agent a brief and it can build a new button, adapt an existing control, or review a family of buttons in your project's language and UI framework.\n\nThe skill guides the agent through press feel, animated progress, cancellation, keyboard focus, and reduced motion. It preserves your existing actions and leaves visual choices open to your brief.\n\nThis plugin supplies instructions. Your agent needs access to the project to edit it and a working runtime to verify the result in motion.",
+    "shortDescription": "Design expressive, animated 3D buttons",
+    "longDescription": "Give your coding agent the creative freedom to design an original interaction around your application.\n\nBuilt on Creative Agency, Predictable Execution (CAPE), Awesome Button combines expressive design, refined motion and predictable behavior. Your agent can create a single button, adapt an existing component or design an entire family of controls.\n\nImplemented in your project's language and UI framework. No additional button library required.",
     "developerName": "Rafael Caferati",
     "category": "Developer Tools",
     "capabilities": ["Design buttons", "Implement interactions", "Review accessibility"],

@@ -17,7 +17,7 @@
 
 The skill follows [Creative Agency, Predictable Execution (CAPE)](CAPE.md). Your agent can turn [the same Save action](#one-action-four-interpretations) into a receipt printer or an instant camera. Both designs preserve your save handler and block repeat taps while it runs.
 
-[**Install the skill**](#install-the-skill) · [See example prompts](#try-it-in-your-project) · [Download the playground](https://github.com/rcaferati/agentic-awesome-button/releases/download/v1.0.0/playground.html) · [Get AGENTS.md](AGENTS.md)
+[**Install the skill**](#install-the-skill) · [See example prompts](#try-it-in-your-project) · [Download the playground](https://github.com/rcaferati/agentic-awesome-button/releases/latest/download/playground.html) · [Get AGENTS.md](AGENTS.md)
 
 ## Install the skill
 
@@ -87,7 +87,7 @@ When your agent can run the project, ask it to try the button at actual size and
   <img src="assets/showcase.webp" width="840" alt="Six web buttons in action. A ticket launches a paper plane, a slingshot flexes, a rocket takes off, letter tiles turn, sound waves pulse and a record spins.">
 </picture>
 
-These recordings show six of the eight designs in the [offline playground](examples/playground.html). [Download the HTML file](https://github.com/rcaferati/agentic-awesome-button/releases/download/v1.0.0/playground.html) and open it in your browser. Try a quick tap, a long hold and a press that you cancel by dragging away.
+These recordings show six of the eight designs in the [offline playground](examples/playground.html). [Download the HTML file](https://github.com/rcaferati/agentic-awesome-button/releases/latest/download/playground.html) and open it in your browser. Try a quick tap, a long hold and a press that you cancel by dragging away.
 
 ## One action, four interpretations
 

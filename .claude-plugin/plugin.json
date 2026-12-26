@@ -1,7 +1,7 @@
 {
   "name": "awesome-button",
-  "version": "1.0.0",
-  "description": "Design, implement, or review tactile 3D buttons in your project's UI framework.",
+  "version": "1.0.1",
+  "description": "An AI agent skill for designing and building expressive, animated 3D buttons across platforms. Built on CAPE, it gives agents creative freedom over design and motion while preserving predictable interactions.",
   "author": {
     "name": "Rafael Caferati",
     "url": "https://github.com/rcaferati"
@@ -9,5 +9,5 @@
   "homepage": "https://github.com/rcaferati/agentic-awesome-button",
   "repository": "https://github.com/rcaferati/agentic-awesome-button",
   "license": "MIT",
-  "keywords": ["button", "interaction-design", "animation", "accessibility", "design-system"]
+  "keywords": ["awesome-button", "ai-agent-skill", "3d-button", "ui-design", "interaction-design", "microinteractions", "animation", "accessibility", "design-system", "cape"]
 }

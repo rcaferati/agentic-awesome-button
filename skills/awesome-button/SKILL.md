@@ -1,10 +1,10 @@
 ---
 name: awesome-button
-description: Design, implement, adapt, or review an Awesome Button on any platform. Use when the user asks for an AwesomeButton component or a tactile 3D button with hover pressure, a spring release, or animated progress.
+description: An AI agent skill for designing and building expressive, animated 3D buttons with creative freedom and predictable interactions across platforms. Use when asked to create, adapt or review an Awesome Button, an AwesomeButton component or a tactile button with animated feedback and progress.
 license: MIT
 metadata:
   author: rcaferati
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Awesome Button
